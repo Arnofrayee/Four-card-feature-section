@@ -1,0 +1,80 @@
+* {
+	margin: 0;
+}
+body {
+	display: flex;
+	font-family: "Poppins";
+	height: 100vh;
+	justify-content: center;
+	align-items: center;
+}
+main {
+	display: flex;
+	gap: 30px;
+	align-items: center;
+}
+h2 {
+	color: #4d4f62;
+	font-weight: 600;
+	font-size: 20px;
+}
+p {
+	color: #7ca0c7;
+	font-weight: 400;
+	font-size: 13px;
+	margin: 0;
+}
+img {
+	display: flex;
+	width: 64px;
+	height: 64px;
+}
+
+.super {
+	width: max-content;
+	height: max-content;
+	border-top: solid 4px #44d3d2;
+	height: max-content;
+	box-shadow: 5px 5px 15px #83a6d280, -5px -5px 15px #83a6d280;
+	border-radius: 8px;
+	padding: 40px;
+}
+.calc {
+	width: max-content;
+	height: max-content;
+	height: max-content;
+	border-top: solid 4px #549ef2;
+	box-shadow: 5px 5px 15px #83a6d280, -5px -5px 15px #83a6d280;
+	border-radius: 8px;
+	padding: 40px;
+}
+.karma {
+	width: max-content;
+	height: max-content;
+	height: max-content;
+	border-top: solid 4px #fcae4a;
+	box-shadow: 5px 5px 15px #83a6d280, -5px -5px 15px #83a6d280;
+	border-radius: 8px;
+	padding: 40px;
+}
+.build {
+	width: max-content;
+	height: max-content;
+	border-top: solid 4px #ea5454;
+	box-shadow: 5px 5px 15px #83a6d280, -5px -5px 15px #83a6d280;
+	border-radius: 8px;
+	padding: 40px;
+}
+.column {
+	display: flex;
+	flex-direction: column;
+	gap: 30px;
+}
+.bu {
+	display: flex;
+	justify-content: center;
+}
+.img {
+	margin-left: auto;
+	width: max-content;
+}
